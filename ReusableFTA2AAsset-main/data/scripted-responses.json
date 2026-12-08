@@ -38,7 +38,7 @@
     {
       "id": "parts",
       "keywords": ["parts", "line item", "what do i need", "materials"],
-      "response": "For your scheduled appointments today, SA-0001 and SA-0004, here are the required line items:\n\n**Battery, High Capacity** (Line Item 00000001) — Quantity: 5.00, Total: $200.00\n\n**Remote Monitoring Subscription** (Line Item 00000002) — Quantity: 3.00, Total: $750.00\n\n**Performance Optimization** (Line Item 00000003) — Quantity: 10.00, Total: $2,500.00\n\n**Starter Kit** (Line Item 00000004) — Quantity: 2.00, Total: $300.00\n\n**Installation Services** (Line Item 00000005) — Quantity: 1.00, Total: $1,500.00",
+      "response": "For your scheduled appointments today, SA-0001 and SA-0004, here are the required line items:\n\n**Battery, High Capacity** (Line Item 00000001) — Quantity: 5.00, Total: $12500.00\n\n**Remote Monitoring Subscription** (Line Item 00000002) — Quantity: 3.00, Total: $2400.00\n\n**Performance Optimization** (Line Item 00000003) — Quantity: 10.00, Total: $5000.00\n\n**Starter Kit** (Line Item 00000004) — Quantity: 2.00, Total: $25000.00\n\n**Installation Services** (Line Item 00000005) — Quantity: 1.00, Total: $1100.00",
       "appointments": [
         {
           "appointmentNumber": "SA-0004",
